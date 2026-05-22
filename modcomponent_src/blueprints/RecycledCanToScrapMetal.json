@@ -1,0 +1,23 @@
+{
+  "Name": "RecycledCanToScrapMetal",
+  "RequiredGear": [
+    {
+      "Item": "GEAR_RecycledCan",
+      "Count": 4,
+      "Units": "Count"
+    }
+  ],
+  "RequiredPowder": [],
+  "RequiredLiquid": [],
+  "RequiredTool": "",
+  "OptionalTools": [],
+  "RequiredCraftingLocation": "Anywhere",
+  "RequiresLitFire": false,
+  "RequiresLight": false,
+  "CraftedResult": "GEAR_ScrapMetal",
+  "CraftedResultCount": 1,
+  "DurationMinutes": 20,
+  "CraftingAudio": "",
+  "AppliedSkill": "None",
+  "ImprovedSkill": "None"
+}
